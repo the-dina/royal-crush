@@ -15,14 +15,22 @@ const PENTATONIC: ReadonlyArray<number> = [
   1046.5, // C6
 ];
 
+interface NavigatorWithAudioSession extends Navigator {
+  audioSession?: { type: string };
+}
+
 /**
- * Zero-asset Web Audio API synthesizer with layered harmonic chimes,
+ * Zero-asset Web Audio API synthesizer with iOS/iPhone-safe unlocking,
+ * `audioSession = 'playback'` routing, recovery from `suspended`/`interrupted`
+ * states, master gain + soft compressor, layered harmonic chimes,
  * noise-shaped blocker/frost/rocket SFX, sub-bass bomb booms, harp fanfares,
  * and optional light mobile haptics.
  */
 export class SoundSynth {
   private ctx: AudioContext | null = null;
+  private masterGain: GainNode | null = null;
   private noiseBuffer: AudioBuffer | null = null;
+  private primed = false;
   private enabled = true;
   private batterySaver = false;
 
@@ -34,19 +42,84 @@ export class SoundSynth {
     this.batterySaver = enabled;
   }
 
+  /**
+   * Registers passive first-gesture unlock listeners so iOS WebKit always
+   * activates AudioContext on touchstart/pointerdown/click (swipes inside
+   * pointermove are not treated as user activation by iOS).
+   */
+  public attachUnlockListeners(): () => void {
+    if (typeof window === 'undefined') return () => undefined;
+    const onGesture = (): void => {
+      this.unlock();
+    };
+    window.addEventListener('touchstart', onGesture, { passive: true, capture: true });
+    window.addEventListener('pointerdown', onGesture, { passive: true, capture: true });
+    window.addEventListener('click', onGesture, { passive: true, capture: true });
+    return () => {
+      window.removeEventListener('touchstart', onGesture, { capture: true });
+      window.removeEventListener('pointerdown', onGesture, { capture: true });
+      window.removeEventListener('click', onGesture, { capture: true });
+    };
+  }
+
   public unlock(): void {
-    if (!this.enabled) return;
-    if (!this.ctx && typeof window !== 'undefined') {
+    if (!this.enabled || typeof window === 'undefined') return;
+
+    // iOS 17+: route Web Audio as playback so audio works even with the side Silent switch ON
+    try {
+      const nav = navigator as NavigatorWithAudioSession;
+      if (nav.audioSession && nav.audioSession.type !== 'playback') {
+        nav.audioSession.type = 'playback';
+      }
+    } catch {
+      // Ignore unsupported audioSession API gracefully.
+    }
+
+    if (!this.ctx) {
       const Ctor =
         window.AudioContext ??
         (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
       if (Ctor) {
-        this.ctx = new Ctor();
-        this.noiseBuffer = this.buildNoiseBuffer(this.ctx);
+        const ctx = new Ctor();
+        const master = ctx.createGain();
+        master.gain.value = 2.0;
+
+        const compressor = ctx.createDynamicsCompressor();
+        compressor.threshold.value = -12;
+        compressor.knee.value = 18;
+        compressor.ratio.value = 6;
+        compressor.attack.value = 0.005;
+        compressor.release.value = 0.12;
+
+        master.connect(compressor);
+        compressor.connect(ctx.destination);
+
+        this.ctx = ctx;
+        this.masterGain = master;
+        this.noiseBuffer = this.buildNoiseBuffer(ctx);
       }
     }
-    if (this.ctx && this.ctx.state === 'suspended') {
-      void this.ctx.resume();
+
+    const ctx = this.ctx;
+    if (!ctx) return;
+
+    // iOS puts AudioContext into 'interrupted' after screen lock or app switch
+    if (ctx.state !== 'running') {
+      void ctx.resume().catch(() => undefined);
+    }
+
+    // Play a 1-sample silent buffer once to satisfy older WebKit unlock requirements
+    if (!this.primed) {
+      try {
+        const silent = ctx.createBuffer(1, 1, ctx.sampleRate);
+        const src = ctx.createBufferSource();
+        src.buffer = silent;
+        src.connect(ctx.destination);
+        src.start(0);
+        this.primed = true;
+      } catch {
+        // Ignore if context is not yet ready; next gesture will retry.
+      }
     }
   }
 
@@ -56,6 +129,20 @@ export class SoundSynth {
     const ctx = this.ctx;
     if (!ctx) return;
 
+    if (ctx.state !== 'running') {
+      void ctx
+        .resume()
+        .then(() => {
+          this.scheduleEvents(ctx, events);
+        })
+        .catch(() => undefined);
+      return;
+    }
+
+    this.scheduleEvents(ctx, events);
+  }
+
+  private scheduleEvents(ctx: AudioContext, events: ReadonlyArray<DomainEvent>): void {
     const now = ctx.currentTime;
     let playedMatch = false;
     let playedCrate = false;
@@ -124,20 +211,39 @@ export class SoundSynth {
     this.unlock();
     const ctx = this.ctx;
     if (!ctx) return;
-    const now = ctx.currentTime;
-    const chord = [523.25, 659.25, 783.99, 1046.5];
-    chord.forEach((f, i) => {
-      this.tone(ctx, f, f * 1.01, 0.34, 'triangle', 0.085, now + i * 0.075);
-      this.tone(ctx, f * 2, f * 2, 0.2, 'sine', 0.03, now + i * 0.075 + 0.01);
-    });
+    const play = (): void => {
+      const now = ctx.currentTime;
+      const chord = [523.25, 659.25, 783.99, 1046.5];
+      chord.forEach((f, i) => {
+        this.tone(ctx, f, f * 1.01, 0.34, 'triangle', 0.085, now + i * 0.075);
+        this.tone(ctx, f * 2, f * 2, 0.2, 'sine', 0.03, now + i * 0.075 + 0.01);
+      });
+    };
+    if (ctx.state !== 'running') {
+      void ctx.resume().then(play).catch(() => undefined);
+    } else {
+      play();
+    }
     this.haptic(16);
   }
 
   public playClick(): void {
     if (!this.enabled) return;
     this.unlock();
-    if (!this.ctx) return;
-    this.tone(this.ctx, 560, 680, 0.055, 'sine', 0.045, this.ctx.currentTime);
+    const ctx = this.ctx;
+    if (!ctx) return;
+    const play = (): void => {
+      this.tone(ctx, 560, 680, 0.055, 'sine', 0.045, ctx.currentTime);
+    };
+    if (ctx.state !== 'running') {
+      void ctx.resume().then(play).catch(() => undefined);
+    } else {
+      play();
+    }
+  }
+
+  private getOutput(ctx: AudioContext): AudioNode {
+    return this.masterGain ?? ctx.destination;
   }
 
   private playMatchChord(ctx: AudioContext, cascade: number, now: number): void {
@@ -234,7 +340,7 @@ export class SoundSynth {
 
     src.connect(filter);
     filter.connect(gain);
-    gain.connect(ctx.destination);
+    gain.connect(this.getOutput(ctx));
     src.start(startTime);
     src.stop(startTime + duration + 0.02);
   }
@@ -259,7 +365,7 @@ export class SoundSynth {
     gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
 
     osc.connect(gain);
-    gain.connect(ctx.destination);
+    gain.connect(this.getOutput(ctx));
     osc.start(startTime);
     osc.stop(startTime + duration + 0.02);
   }

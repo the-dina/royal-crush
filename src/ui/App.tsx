@@ -59,6 +59,10 @@ export const App: React.FC = () => {
   }
 
   useEffect(() => {
+    return soundRef.current?.attachUnlockListeners();
+  }, []);
+
+  useEffect(() => {
     soundRef.current?.setEnabled(save.settings.sound);
     soundRef.current?.setBatterySaver(save.settings.batterySaver);
     rendererRef.current?.setBatterySaver(save.settings.batterySaver);
