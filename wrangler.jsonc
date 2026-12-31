@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "royal-crush-db",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+      "database_id": "38394e30-aaac-4703-8c7d-7c4543a5a35a"
     }
   ]
   // Secret to configure before deploy:
