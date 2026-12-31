@@ -41,7 +41,8 @@ Single source of truth for coding agents working in this repository (`CLAUDE.md`
 - `bun run sim` — Run the Bun Monte Carlo bot simulator against every JSON level pack.
 - `bun run build` — Run TypeScript strict check + Vite production PWA build.
 - `bunx tsc -p tsconfig.worker.json --noEmit` — Type-check the Cloudflare Worker shell.
-- `bun run deploy` — Build PWA and deploy to Cloudflare Workers (`bunx wrangler deploy`).
+- `bun run deploy:init` — One-time Cloudflare setup (login, D1 create & migrate, initial deploy, `SESSION_SECRET`, personal user).
+- `bun run deploy` — Usual deploy (tests, worker type-check, build, safe D1 migrate, `bunx wrangler deploy`).
 
 ## Rules
 

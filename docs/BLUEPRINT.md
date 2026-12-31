@@ -61,6 +61,8 @@ royal-crush/
 ├── wrangler.jsonc                    # Workers Static Assets + D1 binding config
 ├── scripts/
 │   ├── create-user.ts                # CLI-only D1 user provisioning (`bun run create-user`)
+│   ├── deploy-init.ts                # One-time Cloudflare + D1 setup (`bun run deploy:init`)
+│   ├── deploy.ts                     # Usual verified deploy (`bun run deploy`)
 │   └── simulate.ts                   # Bun Monte Carlo balance validator (`bun run sim`)
 └── tests/                            # Vitest unit tests for pure engine & level schemas
 ```

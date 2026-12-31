@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildCreateUserSql } from '../scripts/create-user';
+import { extractDatabaseId, patchWranglerDatabaseId } from '../scripts/deploy-init';
 import {
   createSessionToken,
   generateSaltHex,
@@ -39,5 +40,17 @@ describe('Cloudflare Worker auth crypto', () => {
 
     await expect(buildCreateUserSql('a', 'validpass')).rejects.toThrow(/Username/);
     await expect(buildCreateUserSql('dina', '123')).rejects.toThrow(/Passphrase/);
+  });
+
+  it('extracts D1 database_id and patches wrangler.jsonc safely', () => {
+    const sampleOutput = 'Created database royal-crush-db\n  "database_id": "12345678-1234-1234-1234-123456789abc"\n';
+    const id = extractDatabaseId(sampleOutput);
+    expect(id).toBe('12345678-1234-1234-1234-123456789abc');
+    expect(extractDatabaseId('no uuid here')).toBeNull();
+
+    const raw = '{\n  "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"\n  // keep comment\n}';
+    const patched = patchWranglerDatabaseId(raw, id!);
+    expect(patched).toContain('"database_id": "12345678-1234-1234-1234-123456789abc"');
+    expect(patched).toContain('// keep comment');
   });
 });

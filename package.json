@@ -10,7 +10,8 @@
     "test": "vitest run",
     "sim": "bun scripts/simulate.ts",
     "create-user": "bun scripts/create-user.ts",
-    "deploy": "bun run build && bunx wrangler deploy"
+    "deploy:init": "bun scripts/deploy-init.ts",
+    "deploy": "bun scripts/deploy.ts"
   },
   "dependencies": {
     "react": "^18.3.1",
