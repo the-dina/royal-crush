@@ -16,8 +16,8 @@ export interface CastleRoom {
   readonly items: ReadonlyArray<CastleItem>;
 }
 
-export const CAMPAIGN_LEVEL_COUNT = 60;
-export const TOTAL_AREAS = 10;
+export const CAMPAIGN_LEVEL_COUNT = 120;
+export const TOTAL_AREAS = 20;
 
 export const CASTLE_ROOMS: ReadonlyArray<CastleRoom> = [
   {
@@ -148,6 +148,136 @@ export const CASTLE_ROOMS: ReadonlyArray<CastleRoom> = [
       { id: 'sky_spires', roomId: 10, name: 'Crystal Spires', cost: 3 },
       { id: 'sky_bridge', roomId: 10, name: 'Prism Skybridge', cost: 4 },
       { id: 'sky_beacon', roomId: 10, name: 'Empress Crown Spire', cost: 4 },
+    ],
+  },
+  {
+    id: 11,
+    name: 'Crystal Winter Palace',
+    subtitle: 'Frost & Crates',
+    levelRange: [61, 66],
+    accent: '#60a5fa',
+    items: [
+      { id: 'winter_icicles', roomId: 11, name: 'Icicle Arches', cost: 2 },
+      { id: 'winter_hearth', roomId: 11, name: 'Sapphire Hearth', cost: 3 },
+      { id: 'winter_mirrors', roomId: 11, name: 'Frost Mirrors', cost: 3 },
+      { id: 'winter_throne', roomId: 11, name: 'Glacier Throne', cost: 4 },
+    ],
+  },
+  {
+    id: 12,
+    name: 'Golden Sunroom',
+    subtitle: 'Chains & Sunbeams',
+    levelRange: [67, 72],
+    accent: '#facc15',
+    items: [
+      { id: 'sun_arch', roomId: 12, name: 'Amber Glass Arch', cost: 2 },
+      { id: 'sun_palms', roomId: 12, name: 'Royal Palms', cost: 3 },
+      { id: 'sun_dial', roomId: 12, name: 'Golden Sundial', cost: 3 },
+      { id: 'sun_canopy', roomId: 12, name: 'Solar Canopy', cost: 4 },
+    ],
+  },
+  {
+    id: 13,
+    name: 'Sunken Treasury',
+    subtitle: 'Deep Crowns',
+    levelRange: [73, 78],
+    accent: '#2dd4bf',
+    items: [
+      { id: 'treasury_pillars', roomId: 13, name: 'Coral Pillars', cost: 2 },
+      { id: 'treasury_chests', roomId: 13, name: 'Gilded Chests', cost: 3 },
+      { id: 'treasury_pearls', roomId: 13, name: 'Pearl Urns', cost: 3 },
+      { id: 'treasury_trident', roomId: 13, name: 'Crown Trident', cost: 4 },
+    ],
+  },
+  {
+    id: 14,
+    name: 'Royal Armory',
+    subtitle: 'Shields & Crates',
+    levelRange: [79, 84],
+    accent: '#f87171',
+    items: [
+      { id: 'armory_racks', roomId: 14, name: 'Halberd Racks', cost: 3 },
+      { id: 'armory_shields', roomId: 14, name: 'Heraldic Shields', cost: 3 },
+      { id: 'armory_banner', roomId: 14, name: 'Crimson Standard', cost: 3 },
+      { id: 'armory_armor', roomId: 14, name: 'Gilded Plate Armor', cost: 4 },
+    ],
+  },
+  {
+    id: 15,
+    name: 'Emerald Aviary',
+    subtitle: 'Frost & Crowns',
+    levelRange: [85, 90],
+    accent: '#34d399',
+    items: [
+      { id: 'aviary_dome', roomId: 15, name: 'Glass Trellis Dome', cost: 2 },
+      { id: 'aviary_trees', roomId: 15, name: 'Songbird Trees', cost: 3 },
+      { id: 'aviary_perches', roomId: 15, name: 'Jade Perches', cost: 3 },
+      { id: 'aviary_phoenix', roomId: 15, name: 'Golden Phoenix', cost: 4 },
+    ],
+  },
+  {
+    id: 16,
+    name: 'Masquerade Ballroom',
+    subtitle: 'Chains & Shields',
+    levelRange: [91, 96],
+    accent: '#c084fc',
+    items: [
+      { id: 'ball_floor', roomId: 16, name: 'Checkered Marble', cost: 3 },
+      { id: 'ball_masks', roomId: 16, name: 'Velvet Mask Crest', cost: 3 },
+      { id: 'ball_organ', roomId: 16, name: 'Pipe Organ', cost: 3 },
+      { id: 'ball_chandelier', roomId: 16, name: 'Prism Chandelier', cost: 4 },
+    ],
+  },
+  {
+    id: 17,
+    name: 'Ruby Starforge',
+    subtitle: 'Armored Forge',
+    levelRange: [97, 102],
+    accent: '#fb7185',
+    items: [
+      { id: 'forge_anvil', roomId: 17, name: 'Starlight Anvil', cost: 3 },
+      { id: 'forge_bellows', roomId: 17, name: 'Brass Bellows', cost: 3 },
+      { id: 'forge_crucible', roomId: 17, name: 'Ruby Crucible', cost: 4 },
+      { id: 'forge_crownblade', roomId: 17, name: 'Sovereign Blade', cost: 4 },
+    ],
+  },
+  {
+    id: 18,
+    name: 'Moonlit Labyrinth',
+    subtitle: 'Mazes & Chains',
+    levelRange: [103, 108],
+    accent: '#818cf8',
+    items: [
+      { id: 'laby_hedges', roomId: 18, name: 'Indigo Hedges', cost: 3 },
+      { id: 'laby_lanterns', roomId: 18, name: 'Moon Lanterns', cost: 3 },
+      { id: 'laby_statue', roomId: 18, name: 'Griffin Statue', cost: 3 },
+      { id: 'laby_portal', roomId: 18, name: 'Starlight Portal', cost: 4 },
+    ],
+  },
+  {
+    id: 19,
+    name: 'Celestial Sanctum',
+    subtitle: 'Crowns & Shields',
+    levelRange: [109, 114],
+    accent: '#38bdf8',
+    items: [
+      { id: 'sanctum_altar', roomId: 19, name: 'Astral Altar', cost: 3 },
+      { id: 'sanctum_rings', roomId: 19, name: 'Orbiting Rings', cost: 3 },
+      { id: 'sanctum_scrolls', roomId: 19, name: 'Star Scrolls', cost: 4 },
+      { id: 'sanctum_star', roomId: 19, name: 'North Star Core', cost: 4 },
+    ],
+  },
+  {
+    id: 20,
+    name: 'Eternal Crown Spire',
+    subtitle: 'Grand Royal Finale',
+    levelRange: [115, 120],
+    accent: '#f59e0b',
+    items: [
+      { id: 'eternal_steps', roomId: 20, name: 'Golden Stairway', cost: 3 },
+      { id: 'eternal_pillars', roomId: 20, name: 'Imperial Pillars', cost: 4 },
+      { id: 'eternal_halo', roomId: 20, name: 'Celestial Halo', cost: 4 },
+      { id: 'eternal_crown', roomId: 20, name: 'Eternal Crown', cost: 5 },
     ],
   },
 ];

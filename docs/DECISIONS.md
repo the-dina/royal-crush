@@ -31,10 +31,10 @@
 
 ## ADR-004: Theme, Modes & Content Structure
 
-- **Decision**: Build **Royal Crush** with 10 restorable castle rooms, 60 handcrafted JSON levels, Endless Mode (Level 61+), and Relaxed/Zen Mode.
+- **Decision**: Build **Royal Crush** with 20 restorable castle rooms, 120 handcrafted JSON levels, Endless Mode (Level 121+), and Relaxed/Zen Mode.
 - **Context**: Players need both structured progression (hours of curated play) and unlimited offline replayability on long trips.
 - **Rationale**:
-  - **Royal Campaign**: 60 plain JSON levels (6 per castle room) awarding stars to restore castle decorations.
+  - **Royal Campaign**: 120 plain JSON levels (6 per castle room) awarding stars to restore castle decorations.
   - **Endless Mode**: Deterministic seeded procedural generator reusing the exact same pure FP engine and sawtooth math.
   - **Relaxed / Zen Mode**: Generous moves / low-pressure play for unwinding.
   - Data-driven JSON levels make editing, testing, and adding future packs straightforward.
@@ -55,5 +55,5 @@
 - **Context**: Home Screen PWA installation requires HTTPS, and players may want to sync progress between phone and Mac when online while keeping full offline play on trips.
 - **Rationale**:
   - `localStorage` remains the primary offline-first store so airplane mode always works.
-  - A tiny table-based auth system (Web Crypto PBKDF2-SHA256 salted password hashes + HMAC-SHA256 signed `HttpOnly` cookies + optional `INVITE_CODE` env secret) avoids the complexity of Cloudflare Access.
+  - Public registration is disabled (personal deployment). Accounts are provisioned strictly via CLI (`bun run create-user -- <username> <passphrase> --remote`) using Web Crypto PBKDF2-SHA256 salted password hashes, and login issues HMAC-SHA256 signed `HttpOnly` cookies.
   - When online and signed in, `mergeSaves(local, remote)` (pure FP in `src/engine/sync.ts`) performs a monotonic union of unlocked levels, best stars/scores, and restored castle items so offline progress is never overwritten.

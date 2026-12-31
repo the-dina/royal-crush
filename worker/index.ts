@@ -1,18 +1,11 @@
 import { mergeSaves } from '../src/engine/sync';
 import type { SaveData } from '../src/engine/types';
-import {
-  createSessionToken,
-  generateSaltHex,
-  hashPassword,
-  verifyPassword,
-  verifySessionToken,
-} from './crypto';
+import { createSessionToken, verifyPassword, verifySessionToken } from './crypto';
 
 export interface Env {
   readonly DB: D1Database;
   readonly ASSETS: Fetcher;
   readonly SESSION_SECRET: string;
-  readonly INVITE_CODE?: string;
 }
 
 const SESSION_COOKIE = 'rc_session';
@@ -76,45 +69,6 @@ const handleApi = async (request: Request, env: Env, url: URL): Promise<Response
     const session = await requireSession(request, env);
     if (!session) return json({ user: null });
     return json({ user: { id: session.sub, username: session.username } });
-  }
-
-  if (path === '/api/auth/register' && method === 'POST') {
-    const body = (await request.json().catch(() => null)) as {
-      username?: string;
-      password?: string;
-      inviteCode?: string;
-    } | null;
-    const username = body?.username?.trim().toLowerCase() ?? '';
-    const password = body?.password ?? '';
-
-    if (env.INVITE_CODE && body?.inviteCode !== env.INVITE_CODE) {
-      return json({ error: 'Invalid invite code' }, 403);
-    }
-    if (!/^[a-z0-9_-]{3,24}$/.test(username)) {
-      return json({ error: 'Username must be 3-24 letters, numbers, - or _' }, 400);
-    }
-    if (password.length < 4 || password.length > 128) {
-      return json({ error: 'Passphrase must be at least 4 characters' }, 400);
-    }
-
-    const existing = await env.DB.prepare('SELECT id FROM users WHERE username = ?')
-      .bind(username)
-      .first<{ id: string }>();
-    if (existing) {
-      return json({ error: 'Username already taken' }, 409);
-    }
-
-    const id = crypto.randomUUID();
-    const salt = generateSaltHex();
-    const hash = await hashPassword(password, salt);
-    await env.DB.prepare(
-      'INSERT INTO users (id, username, password_hash, salt, created_at) VALUES (?, ?, ?, ?, ?)'
-    )
-      .bind(id, username, hash, salt, Date.now())
-      .run();
-
-    const token = await createSessionToken(id, username, env.SESSION_SECRET);
-    return json({ user: { id, username } }, 201, { 'Set-Cookie': sessionCookieHeader(token) });
   }
 
   if (path === '/api/auth/login' && method === 'POST') {

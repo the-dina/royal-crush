@@ -15,10 +15,11 @@
       "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
     }
   ]
-  // Secrets to configure before deploy:
+  // Secret to configure before deploy:
   //   bunx wrangler secret put SESSION_SECRET
-  //   bunx wrangler secret put INVITE_CODE      (optional, restricts signup)
   // Create & migrate D1:
   //   bunx wrangler d1 create royal-crush-db
   //   bunx wrangler d1 execute royal-crush-db --remote --file=migrations/0001_init.sql
+  // Create personal account (CLI-only, public signup is disabled):
+  //   bun run create-user -- <username> <passphrase> --remote
 }

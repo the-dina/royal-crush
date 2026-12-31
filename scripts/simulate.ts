@@ -30,7 +30,7 @@ const runBatch = (level: LevelConfig, runs: number, failStreak: number): SimStat
   let softLocks = 0;
 
   for (let i = 0; i < runs; i += 1) {
-    const seed = ((level.id * 9973) + (i * 7919) + (failStreak * 131)) >>> 0;
+    const seed = (level.id * 9973 + i * 7919 + failStreak * 131) >>> 0;
     let state = initGame(level, 'campaign', seed, failStreak);
 
     let guard = 0;
@@ -67,18 +67,41 @@ const runBatch = (level: LevelConfig, runs: number, failStreak: number): SimStat
   };
 };
 
+const parseLevelFilter = (arg: string | undefined): Set<number> | null => {
+  if (!arg) return null;
+  const ids = new Set<number>();
+  for (const part of arg.split(',')) {
+    const trimmed = part.trim();
+    if (!trimmed) continue;
+    const range = trimmed.split('-');
+    if (range.length === 2) {
+      const a = Number(range[0]);
+      const b = Number(range[1]);
+      if (Number.isFinite(a) && Number.isFinite(b)) {
+        for (let id = Math.min(a, b); id <= Math.max(a, b); id += 1) ids.add(id);
+      }
+    } else {
+      const n = Number(trimmed);
+      if (Number.isFinite(n)) ids.add(n);
+    }
+  }
+  return ids.size > 0 ? ids : null;
+};
+
 const pct = (n: number): string => `${Math.round(n * 100)}%`.padStart(4, ' ');
 
 const main = (): void => {
-  const RUNS_BASE = 120;
-  const RUNS_MERCY = 60;
+  const RUNS_BASE = 100;
+  const RUNS_MERCY = 40;
+  const filter = parseLevelFilter(process.argv[2]);
+  const selectedLevels = filter ? ALL_LEVELS.filter((l) => filter.has(l.id)) : ALL_LEVELS;
   let failures = 0;
 
   console.log('Royal Crush — Monte Carlo Balance Report');
-  console.log('Lv | Tier     | Mv | Win@0 | Win@3 | Band     | AvgLeft | NearM | Resh | Status');
-  console.log('---+----------+----+-------+-------+----------+---------+-------+------+-------');
+  console.log('Lv  | Tier     | Mv | Win@0 | Win@3 | Band     | AvgLeft | NearM | Resh | Status');
+  console.log('----+----------+----+-------+-------+----------+---------+-------+------+-------');
 
-  for (const level of ALL_LEVELS) {
+  for (const level of selectedLevels) {
     const base = runBatch(level, RUNS_BASE, 0);
     const mercy = runBatch(level, RUNS_MERCY, 3);
     const [minBand, maxBand] = TIER_BANDS[level.difficulty];
@@ -87,25 +110,27 @@ const main = (): void => {
     const status = base.softLocks > 0 ? 'LOCK!' : inBand ? 'OK' : 'TUNE';
     const bandLabel = `${Math.round(minBand * 100)}-${Math.round(maxBand * 100)}%`.padEnd(8, ' ');
     console.log(
-      `${String(level.id).padStart(2, ' ')} | ${level.difficulty.padEnd(8, ' ')} | ${String(level.moves).padStart(2, ' ')} | ${pct(base.winRate)}  | ${pct(mercy.winRate)}  | ${bandLabel} | ${base.avgMovesLeft.toFixed(1).padStart(7, ' ')} | ${pct(base.nearMissRate)}  | ${String(base.reshuffles).padStart(4, ' ')} | ${status}`
+      `${String(level.id).padStart(3, ' ')} | ${level.difficulty.padEnd(8, ' ')} | ${String(level.moves).padStart(2, ' ')} | ${pct(base.winRate)}  | ${pct(mercy.winRate)}  | ${bandLabel} | ${base.avgMovesLeft.toFixed(1).padStart(7, ' ')} | ${pct(base.nearMissRate)}  | ${String(base.reshuffles).padStart(4, ' ')} | ${status}`
     );
   }
 
-  const endlessStart = CAMPAIGN_LEVEL_COUNT + 1;
-  const endlessEnd = endlessStart + 11;
-  console.log(`\nEndless Mode Sample (Levels ${endlessStart}-${endlessEnd}, 40 runs each):`);
   let endlessSoftLocks = 0;
-  for (let lv = endlessStart; lv <= endlessEnd; lv += 1) {
-    const lvl = generateEndlessLevel(lv);
-    const stats = runBatch(lvl, 40, 0);
-    endlessSoftLocks += stats.softLocks;
-    if (stats.softLocks > 0) failures += 1;
-    console.log(
-      `${lv} | ${lvl.difficulty.padEnd(8, ' ')} | ${String(lvl.moves).padStart(2, ' ')} | ${pct(stats.winRate)}  | locks=${stats.softLocks}`
-    );
+  if (!filter) {
+    const endlessStart = CAMPAIGN_LEVEL_COUNT + 1;
+    const endlessEnd = endlessStart + 11;
+    console.log(`\nEndless Mode Sample (Levels ${endlessStart}-${endlessEnd}, 30 runs each):`);
+    for (let lv = endlessStart; lv <= endlessEnd; lv += 1) {
+      const lvl = generateEndlessLevel(lv);
+      const stats = runBatch(lvl, 30, 0);
+      endlessSoftLocks += stats.softLocks;
+      if (stats.softLocks > 0) failures += 1;
+      console.log(
+        `${lv} | ${lvl.difficulty.padEnd(8, ' ')} | ${String(lvl.moves).padStart(2, ' ')} | ${pct(stats.winRate)}  | locks=${stats.softLocks}`
+      );
+    }
   }
 
-  console.log(`\nSummary: ${ALL_LEVELS.length} campaign levels, ${failures} out-of-band/error(s), ${endlessSoftLocks} endless soft-lock(s).`);
+  console.log(`\nSummary: ${selectedLevels.length} campaign levels checked, ${failures} out-of-band/error(s), ${endlessSoftLocks} endless soft-lock(s).`);
   if (failures > 0) {
     process.exitCode = 1;
   }

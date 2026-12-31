@@ -1,0 +1,153 @@
+[
+  {
+    "id": 61,
+    "area": 11,
+    "title": "Icicle Arches",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }] },
+    "blockers": [
+      { "type": "frost", "row": 3, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "sapphire", "count": 22 }
+    ],
+    "starThresholds": [2600, 4200, 5900]
+  },
+  {
+    "id": 62,
+    "area": 11,
+    "title": "Sapphire Hearth",
+    "difficulty": "normal",
+    "moves": 17,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "sapphire", "count": 30 }
+    ],
+    "starThresholds": [2900, 4500, 6300]
+  },
+  {
+    "id": 63,
+    "area": 11,
+    "title": "Frost Mirrors",
+    "difficulty": "tight",
+    "moves": 15,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 3, "col": 0 }, { "row": 4, "col": 0 }, { "row": 3, "col": 7 }, { "row": 4, "col": 7 }] },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "ruby", "count": 26 }
+    ],
+    "starThresholds": [3000, 4700, 6500]
+  },
+  {
+    "id": 64,
+    "area": 11,
+    "title": "Snowdrift Gallery",
+    "difficulty": "hard",
+    "moves": 13,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 8 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "emerald", "count": 26 }
+    ],
+    "starThresholds": [3100, 4800, 6600]
+  },
+  {
+    "id": 65,
+    "area": 11,
+    "title": "Crystal Courtyard",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "gem", "color": "topaz", "count": 22 }
+    ],
+    "starThresholds": [2600, 4200, 5800]
+  },
+  {
+    "id": 66,
+    "area": 11,
+    "title": "Glacier Throne",
+    "difficulty": "boss",
+    "moves": 15,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 3 }, { "row": 0, "col": 4 }, { "row": 7, "col": 3 }, { "row": 7, "col": 4 }] },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 6, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 6 },
+      { "type": "blocker", "blockerType": "crate", "count": 6 },
+      { "type": "gem", "color": "amethyst", "count": 28 }
+    ],
+    "starThresholds": [3400, 5200, 7200]
+  }
+]

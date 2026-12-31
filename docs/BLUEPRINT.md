@@ -20,8 +20,8 @@ royal-crush/
 │   │   ├── cascade.ts                # Clear -> gravity -> spawn -> settle loop
 │   │   ├── mercy.ts                  # Bounded failStreak-aware spawn weight function
 │   │   ├── reducer.ts                # Pure state transition: (state, action) -> { state, events }
-│   │   ├── endless.ts                # Deterministic procedural level generator (Level 61+)
-│   │   ├── castle.ts                 # 10-room castle restoration rules & star spending
+│   │   ├── endless.ts                # Deterministic procedural level generator (Level 121+)
+│   │   ├── castle.ts                 # 20-room castle restoration rules & star spending
 │   │   ├── sync.ts                   # Pure monotonic mergeSaves(local, remote)
 │   │   └── bot.ts                    # Heuristic player bot for Monte Carlo simulation
 │   ├── levels/
@@ -36,7 +36,8 @@ royal-crush/
 │   │       ├── area-7-alchemist.json # Levels 37–42 (Alchemist's Tower)
 │   │       ├── area-8-harbor.json    # Levels 43–48 (Royal Harbor)
 │   │       ├── area-9-clocktower.json # Levels 49–54 (Gilded Clocktower)
-│   │       └── area-10-skycitadel.json # Levels 55–60 (Sky Citadel Finale)
+│   │       ├── area-10-skycitadel.json # Levels 55–60 (Sky Citadel)
+│   │       ├── area-11-winterpalace.json .. area-20-eternalthrone.json # Levels 61–120
 │   ├── renderer/                     # On-demand 2D Canvas shell
 │   │   ├── canvasBoard.ts            # Event-driven animation loop (0% idle CPU)
 │   │   ├── sprites.ts                # Procedural gem, blocker, and special drawing
@@ -59,6 +60,7 @@ royal-crush/
 │   └── 0001_init.sql                 # D1 tables: users, saves
 ├── wrangler.jsonc                    # Workers Static Assets + D1 binding config
 ├── scripts/
+│   ├── create-user.ts                # CLI-only D1 user provisioning (`bun run create-user`)
 │   └── simulate.ts                   # Bun Monte Carlo balance validator (`bun run sim`)
 └── tests/                            # Vitest unit tests for pure engine & level schemas
 ```

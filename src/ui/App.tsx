@@ -23,7 +23,6 @@ import {
   fetchSessionUser,
   loginCloud,
   logoutCloud,
-  registerCloud,
   syncWithCloud,
 } from '../storage/cloudSync';
 import { loadLocalSave, persistLocalSave } from '../storage/persistence';
@@ -253,15 +252,6 @@ export const App: React.FC = () => {
   const handleLogin = async (username: string, password: string): Promise<string | null> => {
     const res = await loginCloud(username, password);
     if (!res.ok || !res.data?.user) return res.error ?? 'Login failed';
-    setCloudUser(res.data.user);
-    const sync = await syncWithCloud(saveRef.current);
-    if (sync.ok && sync.data?.save) commitSave(sync.data.save);
-    return null;
-  };
-
-  const handleRegister = async (username: string, password: string, inviteCode: string): Promise<string | null> => {
-    const res = await registerCloud(username, password, inviteCode || undefined);
-    if (!res.ok || !res.data?.user) return res.error ?? 'Registration failed';
     setCloudUser(res.data.user);
     const sync = await syncWithCloud(saveRef.current);
     if (sync.ok && sync.data?.save) commitSave(sync.data.save);
@@ -505,7 +495,6 @@ export const App: React.FC = () => {
           onToggleBattery={() => commitSave(updateSettings(save, { batterySaver: !save.settings.batterySaver }, Date.now()))}
           onImportSave={(imported) => commitSave(mergeSaves(save, imported))}
           onLogin={handleLogin}
-          onRegister={handleRegister}
           onLogout={handleLogout}
           onSyncNow={handleSyncNow}
         />

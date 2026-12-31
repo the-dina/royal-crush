@@ -18,6 +18,16 @@ import area7Raw from './packs/area-7-alchemist.json';
 import area8Raw from './packs/area-8-harbor.json';
 import area9Raw from './packs/area-9-clocktower.json';
 import area10Raw from './packs/area-10-skycitadel.json';
+import area11Raw from './packs/area-11-winterpalace.json';
+import area12Raw from './packs/area-12-sunroom.json';
+import area13Raw from './packs/area-13-treasury.json';
+import area14Raw from './packs/area-14-armory.json';
+import area15Raw from './packs/area-15-aviary.json';
+import area16Raw from './packs/area-16-masquerade.json';
+import area17Raw from './packs/area-17-forge.json';
+import area18Raw from './packs/area-18-labyrinth.json';
+import area19Raw from './packs/area-19-sanctum.json';
+import area20Raw from './packs/area-20-eternalthrone.json';
 
 const VALID_COLORS = new Set<GemColor>(['ruby', 'sapphire', 'emerald', 'topaz', 'amethyst']);
 const VALID_BLOCKERS = new Set<BlockerType>(['crate', 'shield', 'frost', 'chain']);
@@ -39,7 +49,7 @@ const assertPos = (v: unknown, rows: number, cols: number, label: string): Pos =
 export const validateLevel = (raw: unknown): LevelConfig => {
   if (!isRecord(raw)) throw new Error('Level must be an object');
   if (typeof raw.id !== 'number' || raw.id < 1) throw new Error('Invalid level id');
-  if (typeof raw.area !== 'number' || raw.area < 1 || raw.area > 10) throw new Error(`Invalid area for level ${raw.id}`);
+  if (typeof raw.area !== 'number' || raw.area < 1 || raw.area > 20) throw new Error(`Invalid area for level ${raw.id}`);
   if (typeof raw.title !== 'string' || raw.title.length === 0) throw new Error(`Invalid title for level ${raw.id}`);
   if (typeof raw.difficulty !== 'string' || !VALID_TIERS.has(raw.difficulty as DifficultyTier)) {
     throw new Error(`Invalid difficulty for level ${raw.id}`);
@@ -163,6 +173,16 @@ export const ALL_LEVELS: ReadonlyArray<LevelConfig> = [
   ...validatePack(area8Raw),
   ...validatePack(area9Raw),
   ...validatePack(area10Raw),
+  ...validatePack(area11Raw),
+  ...validatePack(area12Raw),
+  ...validatePack(area13Raw),
+  ...validatePack(area14Raw),
+  ...validatePack(area15Raw),
+  ...validatePack(area16Raw),
+  ...validatePack(area17Raw),
+  ...validatePack(area18Raw),
+  ...validatePack(area19Raw),
+  ...validatePack(area20Raw),
 ].sort((a, b) => a.id - b.id);
 
 export const getCampaignLevel = (id: number): LevelConfig | undefined =>

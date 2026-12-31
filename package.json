@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "sim": "bun scripts/simulate.ts",
+    "create-user": "bun scripts/create-user.ts",
     "deploy": "bun run build && bunx wrangler deploy"
   },
   "dependencies": {

@@ -1,0 +1,156 @@
+[
+  {
+    "id": 115,
+    "area": 20,
+    "title": "Golden Stairway",
+    "difficulty": "breather",
+    "moves": 28,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3100, 4800, 6600]
+  },
+  {
+    "id": 116,
+    "area": 20,
+    "title": "Imperial Pillars",
+    "difficulty": "normal",
+    "moves": 26,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 3, "col": 0 }, { "row": 4, "col": 0 }, { "row": 3, "col": 7 }, { "row": 4, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 2 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "blocker", "blockerType": "chain", "count": 2 }
+    ],
+    "starThresholds": [3300, 5100, 7000]
+  },
+  {
+    "id": 117,
+    "area": 20,
+    "title": "Celestial Halo",
+    "difficulty": "tight",
+    "moves": 32,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 1, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 6, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 5, "hp": 2 }
+    ],
+    "crowns": [{ "row": 0, "col": 2 }, { "row": 0, "col": 5 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3500, 5400, 7400]
+  },
+  {
+    "id": 118,
+    "area": 20,
+    "title": "Crown Ascendant",
+    "difficulty": "hard",
+    "moves": 31,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 6 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "blocker", "blockerType": "chain", "count": 2 }
+    ],
+    "starThresholds": [3700, 5700, 7800]
+  },
+  {
+    "id": 119,
+    "area": 20,
+    "title": "Dawn of the Spire",
+    "difficulty": "breather",
+    "moves": 28,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 3, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 5, "hp": 1 },
+      { "type": "shield", "row": 5, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 4, "hp": 2 }
+    ],
+    "crowns": [{ "row": 0, "col": 1 }, { "row": 0, "col": 6 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3400, 5200, 7100]
+  },
+  {
+    "id": 120,
+    "area": 20,
+    "title": "Sovereign of Eternity",
+    "difficulty": "boss",
+    "moves": 28,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 6, "hp": 2 },
+      { "type": "chain", "row": 3, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "crowns": [{ "row": 0, "col": 2 }, { "row": 0, "col": 5 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [4200, 6400, 8800]
+  }
+]

@@ -39,16 +39,6 @@ const requestJson = async <T>(
 export const fetchSessionUser = (): Promise<ApiResult<{ user: CloudUser | null }>> =>
   requestJson<{ user: CloudUser | null }>('/api/auth/me');
 
-export const registerCloud = (
-  username: string,
-  password: string,
-  inviteCode?: string
-): Promise<ApiResult<{ user: CloudUser }>> =>
-  requestJson<{ user: CloudUser }>('/api/auth/register', {
-    method: 'POST',
-    body: JSON.stringify({ username, password, inviteCode }),
-  });
-
 export const loginCloud = (
   username: string,
   password: string

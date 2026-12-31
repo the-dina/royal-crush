@@ -1,0 +1,142 @@
+[
+  {
+    "id": 97,
+    "area": 17,
+    "title": "Starlight Anvil",
+    "difficulty": "breather",
+    "moves": 27,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "ruby", "count": 22 }
+    ],
+    "starThresholds": [2800, 4500, 6200]
+  },
+  {
+    "id": 98,
+    "area": 17,
+    "title": "Brass Bellows",
+    "difficulty": "normal",
+    "moves": 26,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 3 }, { "row": 0, "col": 4 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3100, 4800, 6600]
+  },
+  {
+    "id": 99,
+    "area": 17,
+    "title": "Ruby Crucible",
+    "difficulty": "tight",
+    "moves": 25,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3200, 5000, 6900]
+  },
+  {
+    "id": 100,
+    "area": 17,
+    "title": "Centennial Hearth",
+    "difficulty": "hard",
+    "moves": 29,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 6 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3500, 5400, 7400]
+  },
+  {
+    "id": 101,
+    "area": 17,
+    "title": "Tempered Spark",
+    "difficulty": "breather",
+    "moves": 27,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "topaz", "count": 20 }
+    ],
+    "starThresholds": [2900, 4500, 6200]
+  },
+  {
+    "id": 102,
+    "area": 17,
+    "title": "Sovereign Blade",
+    "difficulty": "boss",
+    "moves": 28,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 3, "col": 0 }, { "row": 4, "col": 0 }, { "row": 3, "col": 7 }, { "row": 4, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 2, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 6 },
+      { "type": "blocker", "blockerType": "chain", "count": 2 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3700, 5600, 7700]
+  }
+]

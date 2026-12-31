@@ -1,0 +1,156 @@
+[
+  {
+    "id": 67,
+    "area": 12,
+    "title": "Amber Glass Arch",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "topaz", "count": 22 }
+    ],
+    "starThresholds": [2600, 4200, 5900]
+  },
+  {
+    "id": 68,
+    "area": 12,
+    "title": "Royal Palms",
+    "difficulty": "normal",
+    "moves": 16,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 6 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "emerald", "count": 28 }
+    ],
+    "starThresholds": [2900, 4600, 6400]
+  },
+  {
+    "id": 69,
+    "area": 12,
+    "title": "Golden Sundial",
+    "difficulty": "tight",
+    "moves": 15,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "topaz", "count": 26 }
+    ],
+    "starThresholds": [3000, 4700, 6500]
+  },
+  {
+    "id": 70,
+    "area": 12,
+    "title": "Solstice Prism",
+    "difficulty": "hard",
+    "moves": 14,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 3, "col": 0 }, { "row": 4, "col": 0 }, { "row": 3, "col": 7 }, { "row": 4, "col": 7 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "gem", "color": "ruby", "count": 28 }
+    ],
+    "starThresholds": [3100, 4800, 6600]
+  },
+  {
+    "id": 71,
+    "area": 12,
+    "title": "Sunlit Alcove",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 3, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "gem", "color": "emerald", "count": 22 }
+    ],
+    "starThresholds": [2600, 4200, 5800]
+  },
+  {
+    "id": 72,
+    "area": 12,
+    "title": "Solar Canopy",
+    "difficulty": "boss",
+    "moves": 14,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "amethyst", "count": 28 }
+    ],
+    "starThresholds": [3400, 5200, 7200]
+  }
+]

@@ -86,7 +86,6 @@ interface SettingsModalProps {
   readonly onToggleBattery: () => void;
   readonly onImportSave: (save: SaveData) => void;
   readonly onLogin: (username: string, password: string) => Promise<string | null>;
-  readonly onRegister: (username: string, password: string, inviteCode: string) => Promise<string | null>;
   readonly onLogout: () => Promise<void>;
   readonly onSyncNow: () => Promise<string | null>;
 }
@@ -99,30 +98,24 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   onToggleBattery,
   onImportSave,
   onLogin,
-  onRegister,
   onLogout,
   onSyncNow,
 }) => {
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
-  const [inviteCode, setInviteCode] = useState('');
-  const [authMode, setAuthMode] = useState<'login' | 'register'>('login');
   const [backupText, setBackupText] = useState('');
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  const handleAuth = async (): Promise<void> => {
+  const handleLogin = async (): Promise<void> => {
     if (!username.trim() || password.length < 4) {
       setStatusMsg('Enter a username and a passphrase (4+ chars).');
       return;
     }
     setBusy(true);
-    const err =
-      authMode === 'login'
-        ? await onLogin(username.trim(), password)
-        : await onRegister(username.trim(), password, inviteCode.trim());
+    const err = await onLogin(username.trim(), password);
     setBusy(false);
-    setStatusMsg(err ?? (authMode === 'login' ? 'Signed in & synced!' : 'Account created & synced!'));
+    setStatusMsg(err ?? 'Signed in & synced!');
   };
 
   const handleExport = (): void => {
@@ -202,21 +195,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
             </>
           ) : (
             <>
-              <div style={{ display: 'flex', gap: 6 }}>
-                <button
-                  type="button"
-                  className={`icon-btn ${authMode === 'login' ? 'active' : ''}`}
-                  onClick={() => setAuthMode('login')}
-                >
-                  Login
-                </button>
-                <button
-                  type="button"
-                  className={`icon-btn ${authMode === 'register' ? 'active' : ''}`}
-                  onClick={() => setAuthMode('register')}
-                >
-                  Register
-                </button>
+              <div className="muted" style={{ fontSize: '0.78rem' }}>
+                Personal accounts are created via CLI only.
               </div>
               <input
                 className="field"
@@ -231,18 +211,10 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 placeholder="Passphrase"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                autoComplete={authMode === 'login' ? 'current-password' : 'new-password'}
+                autoComplete="current-password"
               />
-              {authMode === 'register' && (
-                <input
-                  className="field"
-                  placeholder="Invite code (optional)"
-                  value={inviteCode}
-                  onChange={(e) => setInviteCode(e.target.value)}
-                />
-              )}
-              <button type="button" className="secondary-btn" disabled={busy} onClick={() => void handleAuth()}>
-                {busy ? 'Working…' : authMode === 'login' ? 'Sign In & Sync' : 'Create Account'}
+              <button type="button" className="secondary-btn" disabled={busy} onClick={() => void handleLogin()}>
+                {busy ? 'Working…' : 'Sign In & Sync'}
               </button>
             </>
           )}

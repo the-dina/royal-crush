@@ -1,0 +1,141 @@
+[
+  {
+    "id": 79,
+    "area": 14,
+    "title": "Halberd Racks",
+    "difficulty": "breather",
+    "moves": 27,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "ruby", "count": 20 }
+    ],
+    "starThresholds": [2700, 4400, 6100]
+  },
+  {
+    "id": 80,
+    "area": 14,
+    "title": "Heraldic Shields",
+    "difficulty": "normal",
+    "moves": 25,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3000, 4700, 6500]
+  },
+  {
+    "id": 81,
+    "area": 14,
+    "title": "Crimson Standard",
+    "difficulty": "tight",
+    "moves": 24,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 1, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 6, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 }
+    ],
+    "starThresholds": [3100, 4800, 6600]
+  },
+  {
+    "id": 82,
+    "area": 14,
+    "title": "Bastion Vault",
+    "difficulty": "hard",
+    "moves": 31,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 3, "col": 0 }, { "row": 4, "col": 0 }, { "row": 3, "col": 7 }, { "row": 4, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 6 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3300, 5000, 6900]
+  },
+  {
+    "id": 83,
+    "area": 14,
+    "title": "Squire's Hall",
+    "difficulty": "breather",
+    "moves": 27,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "topaz", "count": 20 }
+    ],
+    "starThresholds": [2800, 4400, 6100]
+  },
+  {
+    "id": 84,
+    "area": 14,
+    "title": "Gilded Plate Armor",
+    "difficulty": "boss",
+    "moves": 28,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 6 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3600, 5400, 7400]
+  }
+]

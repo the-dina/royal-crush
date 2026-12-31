@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { buildCreateUserSql } from '../scripts/create-user';
 import {
   createSessionToken,
   generateSaltHex,
@@ -27,5 +28,16 @@ describe('Cloudflare Worker auth crypto', () => {
     expect(await verifySessionToken(token, secret, 1_000 + 60 * 60 * 24 * 31)).toBeNull();
     // Wrong secret rejected
     expect(await verifySessionToken(token, 'other-secret', 1_500)).toBeNull();
+  });
+
+  it('builds verifiable SQL for CLI-only user creation and rejects invalid input', async () => {
+    const built = await buildCreateUserSql('Dina_Royal', 'my-trip-pass', 'id-1', 12345);
+    expect(built.username).toBe('dina_royal');
+    expect(built.sql).toContain("INSERT INTO users (id, username, password_hash, salt, created_at)");
+    expect(built.sql).not.toContain('my-trip-pass');
+    expect(await verifyPassword('my-trip-pass', built.salt, built.passwordHash)).toBe(true);
+
+    await expect(buildCreateUserSql('a', 'validpass')).rejects.toThrow(/Username/);
+    await expect(buildCreateUserSql('dina', '123')).rejects.toThrow(/Passphrase/);
   });
 });

@@ -1,0 +1,151 @@
+[
+  {
+    "id": 109,
+    "area": 19,
+    "title": "Astral Altar",
+    "difficulty": "breather",
+    "moves": 27,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 1 }
+    ],
+    "crowns": [{ "row": 0, "col": 2 }, { "row": 0, "col": 5 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3000, 4600, 6400]
+  },
+  {
+    "id": 110,
+    "area": 19,
+    "title": "Orbiting Rings",
+    "difficulty": "normal",
+    "moves": 36,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 }
+    ],
+    "crowns": [{ "row": 0, "col": 2 }, { "row": 0, "col": 5 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3200, 5000, 6900]
+  },
+  {
+    "id": 111,
+    "area": 19,
+    "title": "Star Scrolls",
+    "difficulty": "tight",
+    "moves": 34,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 1, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 6, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 5, "hp": 2 }
+    ],
+    "crowns": [{ "row": 0, "col": 2 }, { "row": 0, "col": 5 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3400, 5200, 7200]
+  },
+  {
+    "id": 112,
+    "area": 19,
+    "title": "Astral Vault",
+    "difficulty": "hard",
+    "moves": 40,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 3, "col": 0 }, { "row": 4, "col": 0 }, { "row": 3, "col": 7 }, { "row": 4, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "crowns": [{ "row": 0, "col": 1 }, { "row": 0, "col": 6 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 6 },
+      { "type": "blocker", "blockerType": "chain", "count": 2 }
+    ],
+    "starThresholds": [3600, 5500, 7600]
+  },
+  {
+    "id": 113,
+    "area": 19,
+    "title": "Aurora Balcony",
+    "difficulty": "breather",
+    "moves": 28,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 4, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 }
+    ],
+    "crowns": [{ "row": 0, "col": 2 }, { "row": 0, "col": 5 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3000, 4700, 6500]
+  },
+  {
+    "id": 114,
+    "area": 19,
+    "title": "North Star Core",
+    "difficulty": "boss",
+    "moves": 27,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "chain", "row": 4, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "crowns": [{ "row": 0, "col": 2 }, { "row": 0, "col": 5 }],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3800, 5800, 7900]
+  }
+]

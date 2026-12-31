@@ -1,0 +1,146 @@
+[
+  {
+    "id": 91,
+    "area": 16,
+    "title": "Checkered Marble",
+    "difficulty": "breather",
+    "moves": 27,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "gem", "color": "topaz", "count": 20 }
+    ],
+    "starThresholds": [2800, 4400, 6200]
+  },
+  {
+    "id": 92,
+    "area": 16,
+    "title": "Velvet Mask Crest",
+    "difficulty": "normal",
+    "moves": 25,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 4, "hp": 1 },
+      { "type": "shield", "row": 3, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "shield", "count": 4 }
+    ],
+    "starThresholds": [3100, 4800, 6600]
+  },
+  {
+    "id": 93,
+    "area": 16,
+    "title": "Pipe Organ",
+    "difficulty": "tight",
+    "moves": 27,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 3, "col": 0 }, { "row": 4, "col": 0 }, { "row": 3, "col": 7 }, { "row": 4, "col": 7 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "shield", "row": 3, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "shield", "count": 4 }
+    ],
+    "starThresholds": [3200, 4900, 6800]
+  },
+  {
+    "id": 94,
+    "area": 16,
+    "title": "Waltz of Mirrors",
+    "difficulty": "hard",
+    "moves": 28,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 6 },
+      { "type": "blocker", "blockerType": "chain", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3400, 5200, 7200]
+  },
+  {
+    "id": 95,
+    "area": 16,
+    "title": "Silk Promenade",
+    "difficulty": "breather",
+    "moves": 27,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "gem", "color": "ruby", "count": 22 }
+    ],
+    "starThresholds": [2800, 4500, 6200]
+  },
+  {
+    "id": 96,
+    "area": 16,
+    "title": "Prism Chandelier",
+    "difficulty": "boss",
+    "moves": 24,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 4, "hp": 2 },
+      { "type": "chain", "row": 3, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 6, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3600, 5500, 7500]
+  }
+]

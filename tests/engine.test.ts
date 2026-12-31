@@ -155,7 +155,8 @@ describe('Pure FP Engine', () => {
     expect(generateEndlessLevel(start + 3).difficulty).toBe('hard');
     expect(generateEndlessLevel(start + 4).difficulty).toBe('breather');
     expect(generateEndlessLevel(start + 5).difficulty).toBe('boss');
-    expect(ALL_CASTLE_ITEMS).toHaveLength(40);
+    expect(ALL_CASTLE_ITEMS).toHaveLength(80);
+    expect(start).toBe(121);
   });
 
   it('handles castle restoration and monotonic mergeSaves cleanly', () => {

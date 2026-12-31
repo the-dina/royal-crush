@@ -4,7 +4,7 @@ Single source of truth for coding agents working in this repository (`CLAUDE.md`
 
 ## Project Summary
 
-**Royal Crush** is an offline-first, battery-friendly, touch + mouse Match-3 PWA with a 10-room Royal Castle builder meta-game, 60 handcrafted JSON levels, deterministic Endless Mode (Level 61+), and Relaxed/Zen Mode.
+**Royal Crush** is an offline-first, battery-friendly, touch + mouse Match-3 PWA with a 20-room Royal Castle builder meta-game, 120 handcrafted JSON levels, deterministic Endless Mode (Level 121+), and Relaxed/Zen Mode.
 
 - **Stack**: React + TypeScript (`strict`) + Vite + `vite-plugin-pwa`
 - **Docs**: See [docs/DECISIONS.md](docs/DECISIONS.md) and [docs/BLUEPRINT.md](docs/BLUEPRINT.md).

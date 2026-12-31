@@ -1,0 +1,158 @@
+[
+  {
+    "id": 103,
+    "area": 18,
+    "title": "Indigo Hedges",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "sapphire", "count": 22 }
+    ],
+    "starThresholds": [2800, 4400, 6100]
+  },
+  {
+    "id": 104,
+    "area": 18,
+    "title": "Moon Lanterns",
+    "difficulty": "normal",
+    "moves": 17,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 6 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "amethyst", "count": 28 }
+    ],
+    "starThresholds": [3000, 4700, 6500]
+  },
+  {
+    "id": 105,
+    "area": 18,
+    "title": "Griffin Statue",
+    "difficulty": "tight",
+    "moves": 15,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 3, "col": 0 }, { "row": 4, "col": 0 }, { "row": 3, "col": 7 }, { "row": 4, "col": 7 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "emerald", "count": 26 }
+    ],
+    "starThresholds": [3100, 4800, 6700]
+  },
+  {
+    "id": 106,
+    "area": 18,
+    "title": "Winding Hedge",
+    "difficulty": "hard",
+    "moves": 14,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 0 }, { "row": 0, "col": 7 }, { "row": 7, "col": 0 }, { "row": 7, "col": 7 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "amethyst", "count": 26 }
+    ],
+    "starThresholds": [3300, 5100, 7000]
+  },
+  {
+    "id": 107,
+    "area": 18,
+    "title": "Echoing Arch",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 3, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 2 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "sapphire", "count": 22 }
+    ],
+    "starThresholds": [2800, 4400, 6100]
+  },
+  {
+    "id": 108,
+    "area": 18,
+    "title": "Starlight Portal",
+    "difficulty": "boss",
+    "moves": 14,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [{ "row": 0, "col": 3 }, { "row": 0, "col": 4 }, { "row": 7, "col": 3 }, { "row": 7, "col": 4 }] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 6, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "ruby", "count": 28 }
+    ],
+    "starThresholds": [3600, 5500, 7500]
+  }
+]
