@@ -135,7 +135,7 @@ textarea {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 6px;
-  padding: 8px 12px calc(10px + env(safe-area-inset-bottom));
+  padding: 6px 12px max(8px, calc(env(safe-area-inset-bottom) - 16px));
   border-top: 1px solid var(--border);
   background: linear-gradient(180deg, #1d113b 0%, #120926 100%);
 }
@@ -441,17 +441,17 @@ textarea {
 
 .board-wrap {
   flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 280px;
 }
 
 .board-canvas {
-  width: 100%;
-  height: 100%;
-  max-width: 480px;
-  max-height: 480px;
+  max-width: 100%;
+  max-height: 100%;
   touch-action: none;
   user-select: none;
   border-radius: 16px;

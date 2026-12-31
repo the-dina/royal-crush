@@ -19,6 +19,11 @@ interface NavigatorWithAudioSession extends Navigator {
   audioSession?: { type: string };
 }
 
+// 44-byte silent WAV data URI — triggers iOS AVAudioSession Playback so Web Audio
+// emits sound even when the hardware Silent switch is ON (zero external assets).
+const SILENT_WAV_DATA_URI =
+  'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
+
 /**
  * Zero-asset Web Audio API synthesizer with iOS/iPhone-safe unlocking,
  * `audioSession = 'playback'` routing, recovery from `suspended`/`interrupted`
@@ -31,6 +36,7 @@ export class SoundSynth {
   private masterGain: GainNode | null = null;
   private noiseBuffer: AudioBuffer | null = null;
   private primed = false;
+  private htmlAudioPrimed = false;
   private enabled = true;
   private batterySaver = false;
 
@@ -106,6 +112,21 @@ export class SoundSynth {
     // iOS puts AudioContext into 'interrupted' after screen lock or app switch
     if (ctx.state !== 'running') {
       void ctx.resume().catch(() => undefined);
+    }
+
+    // Trigger AVAudioSession Playback category on iOS even if Silent switch is ON
+    if (!this.htmlAudioPrimed) {
+      this.htmlAudioPrimed = true;
+      try {
+        const audio = new Audio(SILENT_WAV_DATA_URI);
+        audio.setAttribute('playsinline', '');
+        audio.volume = 0.01;
+        void audio.play().catch(() => {
+          this.htmlAudioPrimed = false;
+        });
+      } catch {
+        this.htmlAudioPrimed = false;
+      }
     }
 
     // Play a 1-sample silent buffer once to satisfy older WebKit unlock requirements

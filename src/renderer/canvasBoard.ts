@@ -256,6 +256,8 @@ export class CanvasBoardRenderer {
     this.height = Math.max(120, Math.floor(cssHeight));
     this.canvas.width = Math.floor(this.width * dpr);
     this.canvas.height = Math.floor(this.height * dpr);
+    this.canvas.style.width = `${this.width}px`;
+    this.canvas.style.height = `${this.height}px`;
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     this.recomputeLayout();
     this.drawFrame();
@@ -648,8 +650,10 @@ export class CanvasBoardRenderer {
   public pointToCell(clientX: number, clientY: number): Pos | null {
     if (!this.board) return null;
     const rect = this.canvas.getBoundingClientRect();
-    const x = clientX - rect.left - this.offsetX;
-    const y = clientY - rect.top - this.offsetY;
+    const scaleX = rect.width > 0 ? this.width / rect.width : 1;
+    const scaleY = rect.height > 0 ? this.height / rect.height : 1;
+    const x = (clientX - rect.left) * scaleX - this.offsetX;
+    const y = (clientY - rect.top) * scaleY - this.offsetY;
     const col = Math.floor(x / this.cellSize);
     const row = Math.floor(y / this.cellSize);
     if (row < 0 || row >= this.board.rows || col < 0 || col >= this.board.cols) {

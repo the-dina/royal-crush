@@ -201,9 +201,18 @@ export const App: React.FC = () => {
       },
     });
 
+    const resizeObserver =
+      typeof ResizeObserver !== 'undefined' && canvas.parentElement
+        ? new ResizeObserver(handleResize)
+        : null;
+    if (resizeObserver && canvas.parentElement) {
+      resizeObserver.observe(canvas.parentElement);
+    }
+
     window.addEventListener('resize', handleResize);
     return () => {
       window.removeEventListener('resize', handleResize);
+      resizeObserver?.disconnect();
       detach();
       renderer.dispose();
       rendererRef.current = null;
