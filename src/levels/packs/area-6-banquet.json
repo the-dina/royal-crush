@@ -1,0 +1,200 @@
+[
+  {
+    "id": 31,
+    "area": 6,
+    "title": "Banquet Welcome",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "crate", "row": 3, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "gem", "color": "topaz", "count": 20 }
+    ],
+    "starThresholds": [2400, 4000, 5600]
+  },
+  {
+    "id": 32,
+    "area": 6,
+    "title": "Gilded Feast Table",
+    "difficulty": "normal",
+    "moves": 18,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 3, "col": 0 },
+        { "row": 4, "col": 0 },
+        { "row": 3, "col": 7 },
+        { "row": 4, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "gem", "color": "ruby", "count": 28 }
+    ],
+    "starThresholds": [2800, 4400, 6200]
+  },
+  {
+    "id": 33,
+    "area": 6,
+    "title": "Gold Candelabras",
+    "difficulty": "tight",
+    "moves": 14,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "crate", "row": 2, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 6, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 1, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 6, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 1, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 6, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 6 },
+      { "type": "gem", "color": "sapphire", "count": 28 }
+    ],
+    "starThresholds": [2900, 4500, 6300]
+  },
+  {
+    "id": 34,
+    "area": 6,
+    "title": "Royal Tapestries",
+    "difficulty": "hard",
+    "moves": 13,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 },
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "crate", "row": 2, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "gem", "color": "emerald", "count": 26 }
+    ],
+    "starThresholds": [3000, 4700, 6500]
+  },
+  {
+    "id": 35,
+    "area": 6,
+    "title": "Honeyed Goblets",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "emerald", "count": 24 }
+    ],
+    "starThresholds": [2500, 4100, 5700]
+  },
+  {
+    "id": 36,
+    "area": 6,
+    "title": "King's Grand Feast",
+    "difficulty": "boss",
+    "moves": 16,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 3 },
+        { "row": 0, "col": 4 },
+        { "row": 7, "col": 3 },
+        { "row": 7, "col": 4 }
+      ]
+    },
+    "blockers": [
+      { "type": "crate", "row": 2, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 1, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 6, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 1, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 6, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 6 },
+      { "type": "gem", "color": "topaz", "count": 30 }
+    ],
+    "starThresholds": [3300, 5000, 6900]
+  }
+]

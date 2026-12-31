@@ -1,0 +1,181 @@
+[
+  {
+    "id": 7,
+    "area": 2,
+    "title": "Morning Frost",
+    "difficulty": "breather",
+    "moves": 24,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 3, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 8 }
+    ],
+    "starThresholds": [2000, 3400, 4800]
+  },
+  {
+    "id": 8,
+    "area": 2,
+    "title": "Marble Fountain",
+    "difficulty": "normal",
+    "moves": 15,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 12 },
+      { "type": "gem", "color": "sapphire", "count": 28 }
+    ],
+    "starThresholds": [2300, 3800, 5400]
+  },
+  {
+    "id": 9,
+    "area": 2,
+    "title": "Hedge Maze",
+    "difficulty": "tight",
+    "moves": 14,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 3, "col": 0 },
+        { "row": 4, "col": 0 },
+        { "row": 3, "col": 7 },
+        { "row": 4, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 8 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "emerald", "count": 22 }
+    ],
+    "starThresholds": [2500, 4100, 5700]
+  },
+  {
+    "id": 10,
+    "area": 2,
+    "title": "Icebound Rosebeds",
+    "difficulty": "hard",
+    "moves": 14,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 1, "col": 1, "hp": 2 },
+      { "type": "frost", "row": 1, "col": 6, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 6, "col": 1, "hp": 2 },
+      { "type": "frost", "row": 6, "col": 6, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 12 }
+    ],
+    "starThresholds": [2600, 4200, 5900]
+  },
+  {
+    "id": 11,
+    "area": 2,
+    "title": "Sunlit Gazebo",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "emerald", "count": 20 }
+    ],
+    "starThresholds": [2300, 3900, 5500]
+  },
+  {
+    "id": 12,
+    "area": 2,
+    "title": "Winter Conservatory",
+    "difficulty": "boss",
+    "moves": 13,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 },
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "frost", "row": 2, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "frost", "count": 8 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "amethyst", "count": 26 }
+    ],
+    "starThresholds": [2800, 4500, 6200]
+  }
+]

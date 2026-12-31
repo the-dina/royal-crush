@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1,
+    "area": 1,
+    "title": "Welcome to the Throne",
+    "difficulty": "breather",
+    "moves": 22,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "crate", "row": 3, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "ruby", "count": 14 }
+    ],
+    "starThresholds": [1600, 2800, 4200]
+  },
+  {
+    "id": 2,
+    "area": 1,
+    "title": "Velvet Carpet",
+    "difficulty": "normal",
+    "moves": 17,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "crate", "row": 2, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 8 },
+      { "type": "gem", "color": "sapphire", "count": 32 }
+    ],
+    "starThresholds": [2000, 3400, 4900]
+  },
+  {
+    "id": 3,
+    "area": 1,
+    "title": "Twin Pillars",
+    "difficulty": "tight",
+    "moves": 16,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "crate", "row": 2, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 6, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 6, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 6, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 6, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 10 },
+      { "type": "gem", "color": "topaz", "count": 30 }
+    ],
+    "starThresholds": [2200, 3700, 5200]
+  },
+  {
+    "id": 4,
+    "area": 1,
+    "title": "Hall of Timber",
+    "difficulty": "hard",
+    "moves": 14,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "crate", "row": 2, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 5, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 12 },
+      { "type": "gem", "color": "ruby", "count": 28 }
+    ],
+    "starThresholds": [2300, 3800, 5400]
+  },
+  {
+    "id": 5,
+    "area": 1,
+    "title": "Golden Banners",
+    "difficulty": "breather",
+    "moves": 24,
+    "colors": 4,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 },
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "crate", "row": 3, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 6 },
+      { "type": "gem", "color": "emerald", "count": 18 }
+    ],
+    "starThresholds": [2100, 3600, 5100]
+  },
+  {
+    "id": 6,
+    "area": 1,
+    "title": "Thronekeeper's Seal",
+    "difficulty": "boss",
+    "moves": 15,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "crate", "row": 1, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 1, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 2, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "crate", "count": 12 },
+      { "type": "gem", "color": "ruby", "count": 32 }
+    ],
+    "starThresholds": [2600, 4200, 5900]
+  }
+]

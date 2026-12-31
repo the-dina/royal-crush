@@ -1,0 +1,198 @@
+[
+  {
+    "id": 43,
+    "area": 8,
+    "title": "Harbor Lanterns",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 4, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 3, "hp": 1 },
+      { "type": "crate", "row": 5, "col": 4, "hp": 1 }
+    ],
+    "crowns": [
+      { "row": 0, "col": 2 },
+      { "row": 0, "col": 5 }
+    ],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [2600, 4200, 5900]
+  },
+  {
+    "id": 44,
+    "area": 8,
+    "title": "Marble Pier",
+    "difficulty": "normal",
+    "moves": 22,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "crate", "row": 3, "col": 2, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 1 }
+    ],
+    "crowns": [
+      { "row": 0, "col": 2 },
+      { "row": 0, "col": 3 },
+      { "row": 0, "col": 5 }
+    ],
+    "goals": [
+      { "type": "crown", "count": 3 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [2900, 4600, 6400]
+  },
+  {
+    "id": 45,
+    "area": 8,
+    "title": "Tradewind Locks",
+    "difficulty": "tight",
+    "moves": 20,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "crate", "row": 3, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 6, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 1, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 6, "hp": 2 }
+    ],
+    "crowns": [
+      { "row": 0, "col": 1 },
+      { "row": 0, "col": 3 },
+      { "row": 0, "col": 6 }
+    ],
+    "goals": [
+      { "type": "crown", "count": 3 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3000, 4700, 6500]
+  },
+  {
+    "id": 46,
+    "area": 8,
+    "title": "Storm Breakwater",
+    "difficulty": "hard",
+    "moves": 21,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 2, "col": 0 },
+        { "row": 2, "col": 7 },
+        { "row": 5, "col": 0 },
+        { "row": 5, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "crate", "row": 3, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 6, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 1, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 6, "hp": 2 }
+    ],
+    "crowns": [
+      { "row": 0, "col": 1 },
+      { "row": 0, "col": 3 },
+      { "row": 0, "col": 4 },
+      { "row": 0, "col": 6 }
+    ],
+    "goals": [
+      { "type": "crown", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 }
+    ],
+    "starThresholds": [3200, 4900, 6800]
+  },
+  {
+    "id": 47,
+    "area": 8,
+    "title": "Sunlit Lagoon",
+    "difficulty": "breather",
+    "moves": 26,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "frost", "row": 3, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "crowns": [
+      { "row": 0, "col": 2 },
+      { "row": 0, "col": 5 }
+    ],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "blocker", "blockerType": "chain", "count": 2 }
+    ],
+    "starThresholds": [2700, 4300, 6000]
+  },
+  {
+    "id": 48,
+    "area": 8,
+    "title": "Golden Galleon",
+    "difficulty": "boss",
+    "moves": 20,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 },
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "crate", "row": 3, "col": 2, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 1, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 6, "hp": 2 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 2 }
+    ],
+    "crowns": [
+      { "row": 0, "col": 2 },
+      { "row": 0, "col": 3 },
+      { "row": 0, "col": 4 },
+      { "row": 0, "col": 5 }
+    ],
+    "goals": [
+      { "type": "crown", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "blocker", "blockerType": "chain", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 }
+    ],
+    "starThresholds": [3500, 5300, 7300]
+  }
+]

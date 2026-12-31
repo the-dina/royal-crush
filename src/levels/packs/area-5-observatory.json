@@ -1,0 +1,167 @@
+[
+  {
+    "id": 25,
+    "area": 5,
+    "title": "Shields of Starlight",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "gem", "color": "topaz", "count": 18 }
+    ],
+    "starThresholds": [2500, 4100, 5800]
+  },
+  {
+    "id": 26,
+    "area": 5,
+    "title": "Celestial Dome",
+    "difficulty": "normal",
+    "moves": 24,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 },
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 }
+    ],
+    "starThresholds": [2700, 4400, 6200]
+  },
+  {
+    "id": 27,
+    "area": 5,
+    "title": "Telescope Alignment",
+    "difficulty": "tight",
+    "moves": 23,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 3, "col": 1, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 6, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 5, "hp": 2 },
+      { "type": "chain", "row": 2, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "chain", "count": 4 }
+    ],
+    "starThresholds": [2900, 4600, 6400]
+  },
+  {
+    "id": 28,
+    "area": 5,
+    "title": "Planet Orrery",
+    "difficulty": "hard",
+    "moves": 33,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 5, "hp": 2 },
+      { "type": "shield", "row": 3, "col": 3, "hp": 3 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 3 },
+      { "type": "shield", "row": 5, "col": 2, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 1 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "shield", "count": 6 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 }
+    ],
+    "starThresholds": [3100, 4800, 6700]
+  },
+  {
+    "id": 29,
+    "area": 5,
+    "title": "Astral Promenade",
+    "difficulty": "breather",
+    "moves": 26,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "shield", "row": 4, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 4, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 1 }
+    ],
+    "crowns": [
+      { "row": 0, "col": 2 },
+      { "row": 0, "col": 5 }
+    ],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [2800, 4500, 6300]
+  },
+  {
+    "id": 30,
+    "area": 5,
+    "title": "The Royal Finale",
+    "difficulty": "boss",
+    "moves": 24,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 },
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "shield", "row": 2, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 2, "col": 4, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 3, "hp": 2 },
+      { "type": "shield", "row": 5, "col": 4, "hp": 2 },
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 }
+    ],
+    "crowns": [
+      { "row": 0, "col": 2 },
+      { "row": 0, "col": 5 }
+    ],
+    "goals": [
+      { "type": "crown", "count": 2 },
+      { "type": "blocker", "blockerType": "shield", "count": 4 },
+      { "type": "blocker", "blockerType": "chain", "count": 2 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 }
+    ],
+    "starThresholds": [3400, 5200, 7200]
+  }
+]

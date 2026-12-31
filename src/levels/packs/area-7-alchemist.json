@@ -1,0 +1,204 @@
+[
+  {
+    "id": 37,
+    "area": 7,
+    "title": "Elixir Shelf",
+    "difficulty": "breather",
+    "moves": 24,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "gem", "color": "emerald", "count": 20 }
+    ],
+    "starThresholds": [2500, 4100, 5800]
+  },
+  {
+    "id": 38,
+    "area": 7,
+    "title": "Bubbling Cauldron",
+    "difficulty": "normal",
+    "moves": 17,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 1 },
+        { "row": 0, "col": 6 },
+        { "row": 0, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 5, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 6 },
+      { "type": "gem", "color": "amethyst", "count": 28 }
+    ],
+    "starThresholds": [2800, 4400, 6200]
+  },
+  {
+    "id": 39,
+    "area": 7,
+    "title": "Hourglass Flask",
+    "difficulty": "tight",
+    "moves": 16,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 3, "col": 0 },
+        { "row": 4, "col": 0 },
+        { "row": 3, "col": 7 },
+        { "row": 4, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "sapphire", "count": 26 }
+    ],
+    "starThresholds": [3000, 4600, 6400]
+  },
+  {
+    "id": 40,
+    "area": 7,
+    "title": "Rune Crucible",
+    "difficulty": "hard",
+    "moves": 14,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 1, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 1, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 6, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 6, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 2, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 5, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "amethyst", "count": 26 }
+    ],
+    "starThresholds": [3100, 4800, 6600]
+  },
+  {
+    "id": 41,
+    "area": 7,
+    "title": "Emerald Lantern",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "chain", "row": 3, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 2, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "ruby", "count": 22 }
+    ],
+    "starThresholds": [2600, 4200, 5900]
+  },
+  {
+    "id": 42,
+    "area": 7,
+    "title": "Master's Grimoire",
+    "difficulty": "boss",
+    "moves": 15,
+    "colors": 5,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 },
+        { "row": 7, "col": 0 },
+        { "row": 7, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "emerald", "count": 26 }
+    ],
+    "starThresholds": [3400, 5200, 7100]
+  }
+]

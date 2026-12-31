@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "royal-crush",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-02-14",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "royal-crush-db",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+    }
+  ]
+  // Secrets to configure before deploy:
+  //   bunx wrangler secret put SESSION_SECRET
+  //   bunx wrangler secret put INVITE_CODE      (optional, restricts signup)
+  // Create & migrate D1:
+  //   bunx wrangler d1 create royal-crush-db
+  //   bunx wrangler d1 execute royal-crush-db --remote --file=migrations/0001_init.sql
+}

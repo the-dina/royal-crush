@@ -1,0 +1,168 @@
+[
+  {
+    "id": 19,
+    "area": 4,
+    "title": "Golden Chains",
+    "difficulty": "breather",
+    "moves": 24,
+    "colors": 4,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 6 },
+      { "type": "gem", "color": "topaz", "count": 18 }
+    ],
+    "starThresholds": [2300, 3800, 5400]
+  },
+  {
+    "id": 20,
+    "area": 4,
+    "title": "Bound Volumes",
+    "difficulty": "normal",
+    "moves": 17,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "gem", "color": "sapphire", "count": 32 }
+    ],
+    "starThresholds": [2500, 4100, 5700]
+  },
+  {
+    "id": 21,
+    "area": 4,
+    "title": "Brass Globe",
+    "difficulty": "tight",
+    "moves": 15,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 4, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 3, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "gem", "color": "topaz", "count": 24 }
+    ],
+    "starThresholds": [2700, 4300, 6000]
+  },
+  {
+    "id": 22,
+    "area": 4,
+    "title": "Sealed Archives",
+    "difficulty": "hard",
+    "moves": 13,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 6, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 1, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 6, "hp": 1 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 4, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "crate", "count": 4 },
+      { "type": "gem", "color": "amethyst", "count": 28 }
+    ],
+    "starThresholds": [2800, 4400, 6100]
+  },
+  {
+    "id": 23,
+    "area": 4,
+    "title": "Reading Gallery",
+    "difficulty": "breather",
+    "moves": 25,
+    "colors": 4,
+    "grid": {
+      "rows": 8,
+      "cols": 8,
+      "holes": [
+        { "row": 0, "col": 0 },
+        { "row": 0, "col": 7 }
+      ]
+    },
+    "blockers": [
+      { "type": "chain", "row": 3, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 3, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 4, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 3, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 4, "hp": 1 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 4 },
+      { "type": "blocker", "blockerType": "frost", "count": 2 },
+      { "type": "gem", "color": "ruby", "count": 20 }
+    ],
+    "starThresholds": [2400, 3900, 5500]
+  },
+  {
+    "id": 24,
+    "area": 4,
+    "title": "Archivist's Riddle",
+    "difficulty": "boss",
+    "moves": 13,
+    "colors": 5,
+    "grid": { "rows": 8, "cols": 8, "holes": [] },
+    "blockers": [
+      { "type": "chain", "row": 2, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 2, "col": 5, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 2, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 3, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 4, "hp": 1 },
+      { "type": "chain", "row": 5, "col": 5, "hp": 1 },
+      { "type": "frost", "row": 3, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 3, "col": 5, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 2, "hp": 2 },
+      { "type": "frost", "row": 4, "col": 5, "hp": 2 },
+      { "type": "crate", "row": 3, "col": 3, "hp": 2 },
+      { "type": "crate", "row": 4, "col": 4, "hp": 2 }
+    ],
+    "goals": [
+      { "type": "blocker", "blockerType": "chain", "count": 8 },
+      { "type": "blocker", "blockerType": "frost", "count": 4 },
+      { "type": "blocker", "blockerType": "crate", "count": 2 },
+      { "type": "gem", "color": "amethyst", "count": 28 }
+    ],
+    "starThresholds": [3000, 4700, 6500]
+  }
+]
